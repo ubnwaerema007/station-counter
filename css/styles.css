@@ -1,0 +1,61 @@
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url("/images/station.jpg");
+  background-size: cover;
+  text-align: center;
+}
+
+h1 {
+  margin: 20px;
+  font-size: 3rem;
+}
+
+h2 {
+  font-size: 3rem;
+  margin: 20px;
+}
+
+#btnContainer {
+  display: flex;
+  flex-direction: column;
+  place-items: center;
+  margin-bottom: 20px;
+}
+
+button {
+  margin-bottom: 5px;
+  color: whitesmoke;
+  font-weight: bold;
+  font-size: 1.05rem;
+  width: 250px;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease-in;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+#incrementBtn {
+  background: #76041b;
+}
+
+#saveBtn {
+  background: #014c01
+}
+
+#resetBtn {
+  background: #ffa500;
+}
+
+#display {
+  font-weight: bold;
+  font-size: 1.3rem;
+}
